@@ -1872,9 +1872,10 @@ body {
     --aqua-light: #b6f7eacc;
     --aqua-splash: #61e4dacc;
     --aqua-ink: #075c60;
-    --glass-sheen: linear-gradient(157deg, #ffffffd0 0%, #ffffff3a 22%, transparent 46%);
-    --content-surface: var(--glass-sheen), linear-gradient(125deg, #ffffff98, #d4f6ee69);
-    --control-surface: var(--glass-sheen), linear-gradient(115deg, #faffffd2, #c4f3e9bd);
+    --glass-sheen: linear-gradient(157deg, #ffffffd8 0%, #ffffff42 22%, transparent 46%);
+    /* One shared liquid-glass surface for cards and controls. */
+    --content-surface: radial-gradient(ellipse at 100% 0%, #61e4da0d 0%, transparent 58%), linear-gradient(135deg, #ffffffe0 0%, #ffffff70 48%, #f5f8f7a8 100%);
+    --control-surface: var(--content-surface);
     --glass-depth: inset 0 2px 3px #ffffffde, inset 0 -3px 7px #6dbcb417, 0 4px 13px #173d3b13;
 }
 
@@ -1966,10 +1967,10 @@ body {
 
 .achievements-grid { grid-template-columns: minmax(0, 1fr); }
 .achievement-card--wide.result-infrastructure { display: block; grid-column: auto; }
-.result-feature { background: var(--glass-sheen), radial-gradient(ellipse at 100% 0%, #a5f1e293, transparent 70%), linear-gradient(125deg, #ffffffad, #c7f5ea80); }
+.result-feature { background: var(--content-surface); }
 .result-feature .achievement-number { font-size: clamp(3rem, 6vw, 5.5rem); letter-spacing: -0.08em; }
 .result-feature .achievement-title { font-size: clamp(1.2rem, 1rem + 0.65vw, 1.6rem); }
-.result-recognition, .experience-award { background: var(--glass-sheen), linear-gradient(130deg, #d1f8ebba, #f7fffd8c); }
+.result-recognition, .experience-award { background: var(--content-surface); }
 .achievement-card.result-feature .achievement-icon-wrapper {
     position: absolute;
     inset: var(--card-space) var(--card-space) auto auto;
@@ -2008,19 +2009,17 @@ body {
 .capability .skill-header .icon { inline-size: 1.45rem; block-size: 1.45rem; padding: 0.22rem; border: 0; }
 .capability .skill-tags { margin-block-start: 0; }
 .project-card .project-icon {
-    background-image: radial-gradient(#185a5e22 0.65px, transparent 0.8px), linear-gradient(145deg, #e0f7ef, #f4fbfa);
+    background-image: radial-gradient(#52626020 0.65px, transparent 0.8px), linear-gradient(145deg, #f8faf9, #edf1f0);
     background-size: 11px 11px, auto;
 }
 .project-card:nth-child(2) .project-icon {
-    background-image: radial-gradient(#185a5e22 0.65px, transparent 0.8px), linear-gradient(145deg, #e1f4f9, #f5fbfc);
+    background-image: radial-gradient(#52626020 0.65px, transparent 0.8px), linear-gradient(145deg, #f8faf9, #edf1f0);
 }
 .project-card:nth-child(3) .project-icon {
-    background-image: radial-gradient(#185a5e22 0.65px, transparent 0.8px), linear-gradient(145deg, #d9f3ed, #f6fbf8);
+    background-image: radial-gradient(#52626020 0.65px, transparent 0.8px), linear-gradient(145deg, #f8faf9, #edf1f0);
 }
 .project-details strong { color: var(--text-hero); }
-#achievements, #projects { background: radial-gradient(ellipse at 92% 38%, #bceee667, transparent 68%); }
-#experience, #skills { background: radial-gradient(ellipse at 6% 45%, #cdf3ea66, transparent 66%); }
-.contact-layout { background: radial-gradient(ellipse at 95% 75%, #bceee67d, transparent 55%); }
+#achievements, #projects, #experience, #skills, .contact-layout { background: transparent; }
 
 @media (min-width: 44rem) {
     .achievements-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2135,4 +2134,603 @@ body {
         translate: none;
     }
     .is-revealed .achievement-counter { visibility: hidden; }
+}
+
+/* Header glass stays clear and neutral; aqua remains for buttons and key accents. */
+.nav-shell,
+.nav-links.glass {
+    background: linear-gradient(135deg, #ffffffe0 0%, #ffffff70 48%, #f5f8f7a8 100%);
+    border: 1px solid #ffffffb8;
+    box-shadow: inset 0 1px 0 #ffffffec, 0 12px 38px #173d3b16;
+    -webkit-backdrop-filter: blur(22px) saturate(120%);
+    backdrop-filter: blur(22px) saturate(120%);
+}
+.nav-links a:hover,
+.nav-links a[aria-current="location"] {
+    background: #ffffff70;
+    color: var(--text-hero);
+}
+
+/* Use the same clear liquid-glass treatment across every card and button. */
+:is(.glass-card, .skill-category-card, .experience-role, .experience-award,
+    .contact-card, .about-highlights, .achievement-card, .project-card,
+    .education-card, .cert-card),
+.btn,
+.btn:hover,
+.btn-primary,
+.btn-primary:hover,
+.btn-outline,
+.btn-outline:hover {
+    background: var(--content-surface);
+    border: 1px solid #ffffffb8;
+    box-shadow: var(--glass-depth);
+    -webkit-backdrop-filter: blur(20px) saturate(120%);
+    backdrop-filter: blur(20px) saturate(120%);
+}
+
+.btn,
+.btn:hover,
+.btn-primary,
+.btn-primary:hover,
+.btn-outline,
+.btn-outline:hover {
+    color: var(--text-hero);
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-outline:hover {
+    background: linear-gradient(135deg, #ffffffe0 0%, #ffffff80 42%, #b6f7ea8c 100%);
+    box-shadow: var(--glass-depth), 0 0.45rem 1.2rem #61e4da2b;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Keep the resume download action visually consistent with the other buttons. */
+.hero-btns a[download] {
+    border: 1px solid #ffffffb8;
+    background: var(--content-surface);
+    box-shadow: var(--glass-depth);
+    -webkit-backdrop-filter: blur(20px) saturate(120%);
+    backdrop-filter: blur(20px) saturate(120%);
+    color: var(--text-hero);
+}
+
+.hero-btns a[download]:hover {
+    background: linear-gradient(135deg, #ffffffe0 0%, #ffffff80 42%, #b6f7ea8c 100%);
+    box-shadow: var(--glass-depth), 0 0.45rem 1.2rem #61e4da2b;
+}
+
+/* Experience: make the current role the clear starting point, then turn the
+   history into a calm, scannable timeline of expandable role cards. */
+#experience .section-heading,
+#skills .section-heading {
+    margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+#experience .experience-current {
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    border: 1px solid #ffffffb8;
+    border-radius: clamp(1.1rem, 2vw, 1.6rem);
+    box-shadow: var(--glass-depth), 0 1.5rem 3rem #173d3b0d;
+}
+
+#experience .experience-current-header {
+    gap: clamp(1.25rem, 3vw, 3rem);
+}
+
+#experience .experience-status {
+    width: fit-content;
+    margin-block-end: 0.65rem;
+    padding: 0.28rem 0.65rem;
+    border: 1px solid #75d8c855;
+    border-radius: 100vmax;
+    background: #dffaf1a8;
+    color: var(--aqua-ink);
+    letter-spacing: 0.08em;
+}
+
+#experience .experience-status::before {
+    box-shadow: 0 0 0 0.25rem #61e4da2b;
+}
+
+#experience .experience-current h3 {
+    max-inline-size: 18ch;
+    text-wrap: balance;
+}
+
+#experience .experience-company {
+    border: 0;
+    background: transparent;
+    padding-inline: 0;
+    font-size: 1rem;
+}
+
+#experience .experience-dates {
+    margin-block-start: 0.85rem;
+}
+
+#experience .experience-award {
+    align-self: stretch;
+    border: 1px solid #ffffffb8;
+    border-radius: 1rem;
+    background: #ffffff52;
+}
+
+#experience .experience-focus {
+    margin-block-start: clamp(1.5rem, 3vw, 2.5rem);
+    gap: 0.75rem;
+}
+
+#experience .experience-focus > div {
+    min-inline-size: 0;
+    padding: 1rem;
+    border: 1px solid #ffffff94;
+    border-radius: 0.9rem;
+    background: #ffffff42;
+}
+
+#experience .experience-focus dt {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    color: var(--text-hero);
+}
+
+#experience .experience-focus dt::before {
+    content: "";
+    flex: 0 0 0.45rem;
+    inline-size: 0.45rem;
+    block-size: 0.45rem;
+    margin-block-start: 0.42rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 0.25rem #61e4da2b;
+}
+
+#experience .experience-focus dd {
+    margin-inline-start: 1rem;
+}
+
+#experience .experience-history {
+    margin-block-start: clamp(2rem, 5vw, 4rem);
+}
+
+#experience .experience-history > h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-block-end: 1rem;
+    font-size: 0.78rem;
+    color: var(--text-body);
+    font-family: var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+#experience .experience-history > h3::after {
+    content: "";
+    flex: 1;
+    block-size: 1px;
+    background: linear-gradient(90deg, var(--card-border), transparent);
+}
+
+#experience .experience-timeline {
+    gap: 0.85rem;
+}
+
+#experience .experience-role {
+    overflow: hidden;
+    border: 1px solid #ffffffb8;
+    border-radius: 1rem;
+    box-shadow: var(--glass-depth);
+}
+
+#experience .experience-role summary {
+    min-block-size: 5.5rem;
+    transition: background-color 180ms ease;
+}
+
+#experience .experience-role summary:hover,
+#experience .experience-role summary:focus-visible,
+#experience .experience-role[open] summary {
+    background: #ffffff52;
+}
+
+#experience .experience-role summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+}
+
+#experience .job-date {
+    color: var(--text-body);
+    font-size: 0.75rem;
+}
+
+#experience .job-duration {
+    border: 1px solid #ffffff9c;
+    background: #ffffff70;
+}
+
+#experience .job-outcome {
+    padding: 0.45rem 0.65rem;
+    border-inline-start: 2px solid var(--accent);
+    border-radius: 0.35rem;
+    background: #e6faf47a;
+    color: var(--aqua-ink);
+}
+
+#experience .job-toggle {
+    border-color: #75d8c855;
+    background: #ffffff70;
+    color: var(--aqua-ink);
+    transition: transform 180ms ease, background-color 180ms ease;
+}
+
+#experience .experience-role[open] .job-toggle {
+    background: #dffaf1a8;
+    transform: rotate(180deg);
+}
+
+#experience .job-details {
+    margin-inline: var(--role-padding);
+    padding-block: 1rem var(--role-padding);
+    border-block-start-color: #ffffff94;
+}
+
+/* Skills: numbered capability groups and quieter inner category rows make the
+   large skill inventory easier to scan without losing detail. */
+#skills .skills-main-grid {
+    counter-reset: capability;
+    align-items: start;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: clamp(0.8rem, 1.6vw, 1.25rem);
+}
+
+#skills .capability {
+    counter-increment: capability;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    block-size: fit-content;
+    padding: clamp(1.15rem, 2.2vw, 1.6rem);
+    border-radius: 1rem;
+}
+
+#skills .capability > h3 {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    min-block-size: 3.1rem;
+    margin: 0;
+    padding-block-end: 0.9rem;
+    border-block-end: 1px solid #ffffff94;
+    font-size: clamp(1.05rem, 0.95rem + 0.25vw, 1.25rem);
+    line-height: 1.2;
+    text-wrap: balance;
+}
+
+#skills .capability > h3::before {
+    content: counter(capability, decimal-leading-zero);
+    flex: 0 0 auto;
+    padding-block-start: 0.12rem;
+    color: var(--aqua-ink);
+    font: 600 0.68rem/1 var(--mono);
+    letter-spacing: 0.04em;
+}
+
+#skills .capability-tools {
+    flex: 0 1 auto;
+    gap: 1rem;
+    margin-block-start: 1rem;
+}
+
+#skills .skill-category-card {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    padding-block: 0.1rem 0.25rem;
+}
+
+#skills .skill-category-card + .skill-category-card {
+    padding-block-start: 1rem;
+    border-block-start: 1px solid #ffffff94;
+}
+
+#skills .capability .skill-header h4 {
+    color: var(--text-hero);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+#skills .capability .skill-header .icon {
+    background: #dffaf1a8;
+    color: var(--aqua-ink);
+}
+
+#skills .capability .skill-tags {
+    gap: 0.45rem;
+    margin-block-start: 0.75rem;
+}
+
+#skills .skill-tag,
+#skills .skill-item-with-subpoints {
+    border: 1px solid #ffffffb8;
+    border-radius: 0.55rem;
+    background: #ffffff70;
+}
+
+#skills .skill-tag {
+    padding: 0.38rem 0.58rem;
+    color: var(--text-body);
+    font-size: 0.76rem;
+}
+
+#skills .skill-tag:hover {
+    border-color: #75d8c877;
+    color: var(--aqua-ink);
+    transform: translateY(-1px);
+}
+
+#skills .skill-item-with-subpoints {
+    padding: 0.5rem 0.65rem;
+}
+
+#skills .skill-main {
+    color: var(--text-hero);
+    font-weight: 650;
+}
+
+@media (max-width: 47.999rem) {
+    #experience .experience-current-header,
+    #experience .experience-focus {
+        grid-template-columns: 1fr;
+    }
+
+    #experience .experience-role summary {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas: "date toggle" "title toggle" "company toggle" "outcome outcome";
+    }
+
+    #experience .job-outcome {
+        margin-block-start: 0.35rem;
+    }
+}
+
+/* Skills redesign: a content-driven flex layout keeps every panel compact and
+   prevents CSS grid rows from creating large empty areas. */
+#skills .skills-main-grid {
+    display: block;
+    columns: 3 18rem;
+    column-gap: clamp(0.85rem, 1.8vw, 1.25rem);
+}
+
+#skills .capability {
+    display: flex;
+    inline-size: 100%;
+    min-inline-size: 0;
+    max-inline-size: none;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    margin-block-end: clamp(0.85rem, 1.8vw, 1.25rem);
+    align-self: auto;
+    block-size: auto;
+    min-block-size: 0;
+    padding: clamp(1rem, 1.8vw, 1.35rem);
+    border: 1px solid #ffffffb8;
+    border-radius: 1.15rem;
+    background: var(--content-surface);
+    box-shadow: var(--glass-depth);
+}
+
+#skills .capability > h3 {
+    min-block-size: 0;
+    padding-block-end: 0.8rem;
+    font-size: clamp(1rem, 0.9rem + 0.22vw, 1.15rem);
+}
+
+#skills .capability-tools {
+    display: grid;
+    flex: none;
+    gap: 0.8rem;
+    margin-block-start: 0.85rem;
+}
+
+#skills .skill-category-card {
+    padding: 0;
+}
+
+#skills .skill-category-card + .skill-category-card {
+    padding-block-start: 0.85rem;
+}
+
+#skills .capability .skill-header h4 {
+    margin: 0;
+    font-size: 0.72rem;
+    line-height: 1.35;
+}
+
+#skills .capability .skill-header .icon {
+    inline-size: 1.65rem;
+    block-size: 1.65rem;
+    padding: 0.28rem;
+}
+
+#skills .capability .skill-tags {
+    gap: 0.4rem;
+    margin-block-start: 0.65rem;
+}
+
+#skills .skill-tag {
+    padding: 0.34rem 0.52rem;
+    font-size: 0.72rem;
+    line-height: 1.3;
+}
+
+#skills .skill-item-with-subpoints {
+    padding: 0.45rem 0.55rem;
+}
+
+@media (max-width: 47.999rem) {
+    #skills .skills-main-grid {
+        columns: 1;
+    }
+
+    #skills .capability {
+        min-inline-size: 100%;
+    }
+}
+
+/* Transparent liquid-glass controls: light, layered, and never frosted. */
+:root {
+    --liquid-button-fill: linear-gradient(135deg,
+        rgba(255, 255, 255, 0.30) 0%,
+        rgba(255, 255, 255, 0.08) 44%,
+        rgba(97, 228, 218, 0.14) 100%);
+    --liquid-button-hover: linear-gradient(135deg,
+        rgba(255, 255, 255, 0.46) 0%,
+        rgba(255, 255, 255, 0.12) 42%,
+        rgba(97, 228, 218, 0.22) 100%);
+    --liquid-button-border: rgba(255, 255, 255, 0.68);
+}
+
+:is(button, .btn, .job-toggle) {
+    position: relative;
+    overflow: hidden;
+    appearance: none;
+    background: var(--liquid-button-fill) !important;
+    border: 1px solid var(--liquid-button-border) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.78),
+        inset 0 -1px 0 rgba(8, 108, 99, 0.12),
+        0 5px 16px rgba(23, 61, 59, 0.10) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    color: var(--text-hero);
+}
+
+:is(button, .btn, .job-toggle)::before {
+    content: "";
+    position: absolute;
+    inset: 1px 18% auto 1px;
+    block-size: 35%;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.48), transparent);
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+:is(button, .btn, .job-toggle):hover {
+    background: var(--liquid-button-hover) !important;
+    border-color: rgba(97, 228, 218, 0.58) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.88),
+        inset 0 -1px 0 rgba(8, 108, 99, 0.16),
+        0 8px 20px rgba(23, 61, 59, 0.14) !important;
+    color: var(--aqua-ink);
+}
+
+:is(button, .btn, .job-toggle):active {
+    transform: translateY(1px);
+    box-shadow:
+        inset 0 2px 4px rgba(8, 108, 99, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.62) !important;
+}
+
+.btn > .icon {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.16) !important;
+    border-color: rgba(255, 255, 255, 0.52);
+}
+
+.mobile-menu-toggle span,
+.go-to-top .icon {
+    position: relative;
+    z-index: 1;
+}
+
+/* Typography refinement: a calmer reading face with a sharper display hierarchy. */
+body {
+    font-family: var(--sans);
+    font-weight: 400;
+    line-height: 1.62;
+    font-kerning: normal;
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+:where(h1, h2, h3, h4, .logo, .btn, button) {
+    font-family: var(--sans);
+    font-kerning: normal;
+}
+
+:where(h1, h2, h3, h4) {
+    font-weight: 680;
+    letter-spacing: -0.035em;
+}
+
+.main-role {
+    font-weight: 700;
+    letter-spacing: -0.06em;
+    line-height: 0.98;
+}
+
+.section-title {
+    font-weight: 680;
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+}
+
+.hero-position {
+    font-weight: 560;
+    letter-spacing: -0.025em;
+    line-height: 1.28;
+}
+
+.hero-subline,
+.about-copy > p,
+.project-lead,
+.project-details,
+.achievement-desc,
+.job-details,
+.contact-subtitle {
+    letter-spacing: -0.008em;
+}
+
+.hero-kicker,
+.section-eyebrow,
+.experience-status,
+.experience-history > h3,
+.skill-header h4,
+.job-date,
+.education-date,
+.cert-card > span {
+    font-family: var(--mono);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.btn,
+.nav-links a,
+.logo {
+    letter-spacing: -0.012em;
+}
+
+.btn {
+    font-weight: 650;
+}
+
+.achievement-number {
+    font-family: var(--sans);
+    font-weight: 700;
+    letter-spacing: -0.065em;
+    font-variant-numeric: tabular-nums lining-nums;
 }
