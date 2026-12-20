@@ -64,12 +64,10 @@
                 <ul class="nav-links" id="navLinks">
                     <li><a href="#about">About</a></li>
                     <li><a href="#achievements">Results</a></li>
-                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#experience">Work experience</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact">Get in touch</a></li>
                 </ul>
                 <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
                     <span></span>
@@ -86,20 +84,22 @@
             <div class="container">
                 <div class="hero-wrapper">
                     <div class="hero-content">
-                        <h1 id="hero-title" class="main-role">AI Engineer who ships vision models and fine-tuned LLMs.</h1>
-                        <p class="hero-subline">Currently working at E3electric.ai.</p>
-                        <p class="hero-subline">Real-time on-device AI, LLM systems, and production APIs.</p>
+                        <div class="hero-intro">
+                            <p class="hero-kicker">AI engineer based in Bengaluru</p>
+                            <h1 id="hero-title" class="main-role">Hi, I’m Sivadhandapani S.</h1>
+                        </div>
+                        <p class="hero-position">I design and engineer AI systems that move from research into real products.</p>
+                        <p class="hero-subline">At E3electric.ai, I build real-time computer vision for mobile devices, LLM systems, and production APIs. My work also spans UI/UX design, from designing mobile screens to integrating AI into the app.</p>
                         <div class="hero-btns">
-                            <a href="#contact" class="btn btn-primary"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-mail"></use></svg> Contact</a>
-                            <a href="#experience" class="btn btn-outline glass"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-work"></use></svg> View experience</a>
+                            <a href="#projects" class="btn btn-primary"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-launch"></use></svg> See my projects</a>
+                            <a href="#contact" class="btn btn-outline glass"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-mail"></use></svg> Let’s connect</a>
                             <a href="assets/SIVADHANDAPANI_S_RESUME.pdf" download class="btn btn-outline glass"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-document"></use></svg> Download resume</a>
                         </div>
                     </div>
-                    <div class="hero-image">
-                        <div class="image-wrapper glass">
-                            <img src="assets/my_pic.jpg" width="864" height="1152" fetchpriority="high" alt="Sivadhandapani S leaning against a railing">
-                        </div>
-                    </div>
+                    <figure class="hero-image">
+                        <img src="assets/my_pic.jpg" width="864" height="1152" fetchpriority="high" alt="Sivadhandapani S leaning against a railing">
+                        <figcaption>Software Engineer, AI/ML · E3electric.ai</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
@@ -108,13 +108,16 @@
         <section id="about" tabindex="-1" class="section" aria-labelledby="about-title">
             <div class="container">
                 <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">01</span> Profile</p>
                     <h2 id="about-title" class="section-title">About me</h2>
                 </div>
                 <div class="about-story glass" data-reveal>
                     <span class="about-emblem"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-person"></use></svg></span>
                     <div class="about-copy">
                         <p>Hey, I&rsquo;m Sivadhandapani S, an AI engineer in Bengaluru. I hold a B.Tech in AI and Machine Learning from Hindusthan College of Engineering and Technology with a CGPA of 8.16/10. I&rsquo;m specialized in deep learning and LLM agents, and I&rsquo;m low-key obsessed with building low-cost, high-efficiency agent systems. My favorite part is what comes after training, when a model has to be fast, accurate and stable enough for real users. I also work across computer vision, medical imaging, natural language processing, voice AI, edge AI, generative AI and MLOps, and I&rsquo;m always learning something new from every release.</p>
+                        <ul class="about-range" aria-label="Areas of practice">
+                            <li>Computer vision</li><li>LLMs</li><li>Edge AI</li><li>Medical imaging</li>
+                            <li>Voice AI</li><li>MLOps</li><li>UI/UX</li>
+                        </ul>
                     </div>
                     <ul class="about-highlights" aria-label="Highlights">
                         <li><strong>92%</strong> detection accuracy for on-device rider assistance</li>
@@ -130,11 +133,10 @@
         <section id="achievements" tabindex="-1" class="section" aria-labelledby="achievements-title">
             <div class="container">
                 <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">02</span> Results</p>
                     <h2 id="achievements-title" class="section-title">Results from my work</h2>
                 </div>
                 <div class="achievements-grid">
-                    <div class="achievement-card glass glass-card" data-reveal>
+                    <div class="achievement-card result-feature glass glass-card" data-reveal>
                         <div class="achievement-icon-wrapper">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-mobile"></use></svg>
                         </div>
@@ -144,27 +146,7 @@
                             <div class="achievement-desc">I built a Flutter plugin in C++ with NCNN for E3electric.ai’s rider assistance app. The detector ran at 15–30 FPS on Android and about 25 FPS on iPhones. I also developed voice-enabled AI for the app.</div>
                         </div>
                     </div>
-                    <div class="achievement-card highlight glass glass-card" data-reveal>
-                        <div class="achievement-icon-wrapper">
-                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-award"></use></svg>
-                        </div>
-                        <div class="achievement-content">
-                            <div class="achievement-number achievement-award-metric">3 months</div>
-                            <h3 class="achievement-title">Best Performance Award</h3>
-                            <div class="achievement-desc">I earned this within 3 months of joining E3electric.ai for my work on AI vision models, Flutter integration, and UI/UX design.</div>
-                        </div>
-                    </div>
-                    <div class="achievement-card highlight glass glass-card" data-reveal>
-                        <div class="achievement-icon-wrapper">
-                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-trend"></use></svg>
-                        </div>
-                        <div class="achievement-content">
-                            <div class="achievement-number" style="--achievement-target: 23"><span class="achievement-value">23%</span><span class="achievement-counter" aria-hidden="true"></span></div>
-                            <h3 class="achievement-title">Revenue growth</h3>
-                            <div class="achievement-desc">I added pattern-based report generation alongside context-based reporting to help radiologists draft reports. It drew interest from more clients and became their second most-used feature. It helped grow revenue by 23%.</div>
-                        </div>
-                    </div>
-                    <div class="achievement-card highlight glass glass-card" data-reveal>
+                    <div class="achievement-card result-feature highlight glass glass-card" data-reveal>
                         <div class="achievement-icon-wrapper">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-trend"></use></svg>
                         </div>
@@ -174,7 +156,7 @@
                             <div class="achievement-desc">At Manentia.ai, I fine-tuned Llama 3.1-8B and Mixtral-8X-7B with QLoRA for chest CT and X-ray reports. I added OpenAI Whisper so radiologists could dictate and correct reports in real time. I refined the system with their feedback and enriched datasets.</div>
                         </div>
                     </div>
-                    <div class="achievement-card highlight glass glass-card" data-reveal>
+                    <div class="achievement-card result-support highlight glass glass-card" data-reveal>
                         <div class="achievement-icon-wrapper">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-target"></use></svg>
                         </div>
@@ -184,7 +166,27 @@
                             <div class="achievement-desc">At GreenBotz, I built a detector that ran in real time at 0.2 ms per frame on a Raspberry Pi Zero with 512 MB of RAM.</div>
                         </div>
                     </div>
-                    <div class="achievement-card achievement-card--detail achievement-card--wide glass glass-card" data-reveal>
+                    <div class="achievement-card result-support highlight glass glass-card" data-reveal>
+                        <div class="achievement-icon-wrapper">
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-trend"></use></svg>
+                        </div>
+                        <div class="achievement-content">
+                            <div class="achievement-number" style="--achievement-target: 23"><span class="achievement-value">23%</span><span class="achievement-counter" aria-hidden="true"></span></div>
+                            <h3 class="achievement-title">Revenue growth</h3>
+                            <div class="achievement-desc">I added pattern-based report generation alongside context-based reporting to help radiologists draft reports. It drew interest from more clients and became their second most-used feature. It helped grow revenue by 23%.</div>
+                        </div>
+                    </div>
+                    <div class="achievement-card result-recognition highlight glass glass-card" data-reveal>
+                        <div class="achievement-icon-wrapper">
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-award"></use></svg>
+                        </div>
+                        <div class="achievement-content">
+                            <div class="achievement-number achievement-award-metric">3 months</div>
+                            <h3 class="achievement-title">Best Performance Award</h3>
+                            <div class="achievement-desc">I earned this within 3 months of joining E3electric.ai for my work on AI vision models, Flutter integration, and UI/UX design.</div>
+                        </div>
+                    </div>
+                    <div class="achievement-card result-infrastructure achievement-card--detail achievement-card--wide glass glass-card" data-reveal>
                         <div class="achievement-icon-wrapper">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-cloud"></use></svg>
                         </div>
@@ -201,11 +203,10 @@
         <section id="experience" tabindex="-1" class="section" aria-labelledby="experience-title">
             <div class="container">
                 <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">03</span> Career</p>
-                    <h2 id="experience-title" class="section-title">Experience</h2>
+                    <h2 id="experience-title" class="section-title">Work experience</h2>
                 </div>
 
-                <article class="experience-current glass" aria-labelledby="current-role-title" data-reveal>
+                <article class="experience-current" aria-labelledby="current-role-title" data-reveal>
                     <div class="experience-current-header">
                         <div>
                             <p class="experience-status">Current role</p>
@@ -255,7 +256,7 @@
                     <h3>Previous roles</h3>
                     <ol class="experience-timeline" role="list">
                         <li>
-                            <details class="experience-role glass" data-reveal>
+                            <details class="experience-role" data-reveal>
                                 <summary>
                                     <span class="job-date">
                                         <time datetime="2025-03">Mar 2025</time> – <time datetime="2025-05">May 2025</time>
@@ -274,7 +275,7 @@
                             </details>
                         </li>
                         <li>
-                            <details class="experience-role glass" data-reveal>
+                            <details class="experience-role" data-reveal>
                                 <summary>
                                     <span class="job-date">
                                         <time datetime="2024-06">Jun 2024</time> – <time datetime="2025-02">Feb 2025</time>
@@ -294,7 +295,7 @@
                             </details>
                         </li>
                         <li>
-                            <details class="experience-role glass" data-reveal>
+                            <details class="experience-role" data-reveal>
                                 <summary>
                                     <span class="job-date">
                                         <time datetime="2024-04">Apr 2024</time> – <time datetime="2024-07">Jul 2024</time>
@@ -312,7 +313,7 @@
                             </details>
                         </li>
                         <li>
-                            <details class="experience-role glass" data-reveal>
+                            <details class="experience-role" data-reveal>
                                 <summary>
                                     <span class="job-date">
                                         <time datetime="2023-08">Aug 2023</time> – <time datetime="2023-10">Oct 2023</time>
@@ -330,7 +331,7 @@
                             </details>
                         </li>
                         <li>
-                            <details class="experience-role glass" data-reveal>
+                            <details class="experience-role" data-reveal>
                                 <summary>
                                     <span class="job-date">
                                         <time datetime="2023-06">Jun 2023</time> – <time datetime="2023-08">Aug 2023</time>
@@ -356,222 +357,307 @@
         <section id="skills" tabindex="-1" class="section" aria-labelledby="skills-title">
             <div class="container">
                 <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">04</span> Skills</p>
-                    <h2 id="skills-title" class="section-title">Tools I use</h2>
+                    <h2 id="skills-title" class="section-title">Skills</h2>
                 </div>
                 <div class="skills-main-grid">
-                    <!-- 1. Programming Languages -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-code"></use></svg> Languages &amp; OS</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Python (OOP)</span>
-                            <span class="skill-tag">Dart</span>
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">C++</span>
-                            <span class="skill-tag">Windows</span>
-                            <span class="skill-tag">Linux</span>
-                        </div>
-                    </div>
-
-                    <!-- 2. Core Skills -->
-                    <div class="skill-category-card highlight-genai glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-chip"></use></svg> Core Skills</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Artificial Intelligence</span>
-                            <span class="skill-tag">Machine Learning</span>
-                            <span class="skill-tag">Deep Learning</span>
-                            <span class="skill-tag">Transfer Learning</span>
-                            <span class="skill-tag">Computer Vision</span>
-                            <span class="skill-tag">Natural Language Processing (NLP)</span>
-                            <span class="skill-tag">MLOps</span>
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">Generative AI</span>
-                                <ul class="skill-subpoints">
-                                    <li>SLM</li>
-                                    <li>LLM</li>
-                                    <li>VLM</li>
-                                </ul>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>AI and machine learning</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-chip"></use></svg> Core Skills</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Artificial Intelligence</span>
+                                    <span class="skill-tag">Machine Learning</span>
+                                    <span class="skill-tag">Deep Learning</span>
+                                    <span class="skill-tag">Transfer Learning</span>
+                                    <span class="skill-tag">Computer Vision</span>
+                                    <span class="skill-tag">Natural Language Processing (NLP)</span>
+                                    <span class="skill-tag">MLOps</span>
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">Generative AI</span>
+                                        <ul class="skill-subpoints">
+                                            <li>SLM</li>
+                                            <li>LLM</li>
+                                            <li>VLM</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-layers"></use></svg> ML Frameworks</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">PyTorch</span>
+                                        <ul class="skill-subpoints">
+                                            <li>Lightning</li>
+                                        </ul>
+                                    </div>
+                                    <span class="skill-tag">TensorFlow</span>
+                                    <span class="skill-tag">Keras</span>
+                                    <span class="skill-tag">Scikit-learn</span>
+                                    <span class="skill-tag">Torchvision</span>
+                                    <span class="skill-tag">OpenCV</span>
+                                    <span class="skill-tag">Ultralytics</span>
+                                    <span class="skill-tag">ONNX</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- 3. ML Frameworks -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-layers"></use></svg> ML Frameworks</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">PyTorch</span>
-                                <ul class="skill-subpoints">
-                                    <li>Lightning</li>
-                                </ul>
-                            </div>
-                            <span class="skill-tag">TensorFlow</span>
-                            <span class="skill-tag">Keras</span>
-                            <span class="skill-tag">Scikit-learn</span>
-                            <span class="skill-tag">Torchvision</span>
-                            <span class="skill-tag">OpenCV</span>
-                            <span class="skill-tag">Ultralytics</span>
-                            <span class="skill-tag">ONNX</span>
-                        </div>
-                    </div>
-
-                    <!-- 4. LLM Skills -->
-                    <div class="skill-category-card highlight-genai glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-chat"></use></svg> LLM Skills</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">Fine-tuning</span>
-                                <ul class="skill-subpoints">
-                                    <li>LoRA</li>
-                                    <li>QLoRA</li>
-                                </ul>
-                            </div>
-                            <span class="skill-tag">Prompt Engineering</span>
-                            <span class="skill-tag">Retrieval-Augmented Generation (RAG)</span>
-                            <span class="skill-tag">Agents</span>
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">Agent protocols</span>
-                                <ul class="skill-subpoints">
-                                    <li>UTCP</li>
-                                    <li>MCP</li>
-                                    <li>A2A</li>
-                                </ul>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Computer vision and medical imaging</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-pulse"></use></svg> Medical Imaging Skills</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">NIfTI</span>
+                                    <span class="skill-tag">DICOM</span>
+                                    <span class="skill-tag">ITK-Snap</span>
+                                    <span class="skill-tag">Pydicom</span>
+                                    <span class="skill-tag">Nibabel</span>
+                                    <span class="skill-tag">MONAI</span>
+                                    <span class="skill-tag">TorchIO</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- 5. Gen AI Libraries -->
-                    <div class="skill-category-card highlight-genai glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-book"></use></svg> Gen AI Libraries</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">LangChain</span>
-                            <span class="skill-tag">LlamaIndex</span>
-                            <span class="skill-tag">Langsmith</span>
-                            <span class="skill-tag">CrewAI</span>
-                            <span class="skill-tag">Hugging Face</span>
-                            <span class="skill-tag">NLTK</span>
-                            <span class="skill-tag">SciPy</span>
-                            <span class="skill-tag">BeautifulSoup4</span>
-                            <span class="skill-tag">Transformers</span>
-                        </div>
-                    </div>
-
-                    <!-- 6. Databases -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-database"></use></svg> Databases</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">MySQL</span>
-                            <span class="skill-tag">MongoDB</span>
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">Vector Databases</span>
-                                <ul class="skill-subpoints">
-                                    <li>Chroma</li>
-                                    <li>FAISS</li>
-                                    <li>Pinecone</li>
-                                </ul>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>LLMs and agent workflows</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-chat"></use></svg> LLM Skills</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">Fine-tuning</span>
+                                        <ul class="skill-subpoints">
+                                            <li>LoRA</li>
+                                            <li>QLoRA</li>
+                                        </ul>
+                                    </div>
+                                    <span class="skill-tag">Prompt Engineering</span>
+                                    <span class="skill-tag">Retrieval-Augmented Generation (RAG)</span>
+                                    <span class="skill-tag">Agents</span>
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">Agent protocols</span>
+                                        <ul class="skill-subpoints">
+                                            <li>UTCP</li>
+                                            <li>MCP</li>
+                                            <li>A2A</li>
+                                        </ul>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="skill-item-with-subpoints">
-                                <span class="skill-main">Graph DB</span>
-                                <ul class="skill-subpoints">
-                                    <li>Neo4j</li>
-                                </ul>
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-book"></use></svg> Gen AI Libraries</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">LangChain</span>
+                                    <span class="skill-tag">LlamaIndex</span>
+                                    <span class="skill-tag">Langsmith</span>
+                                    <span class="skill-tag">CrewAI</span>
+                                    <span class="skill-tag">Hugging Face</span>
+                                    <span class="skill-tag">NLTK</span>
+                                    <span class="skill-tag">SciPy</span>
+                                    <span class="skill-tag">BeautifulSoup4</span>
+                                    <span class="skill-tag">Transformers</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- 7. MLOps Tools -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-launch"></use></svg> MLOps Tools</h3>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Production engineering and APIs</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-code"></use></svg> Languages &amp; OS</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Python (OOP)</span>
+                                    <span class="skill-tag">Dart</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">C++</span>
+                                    <span class="skill-tag">Windows</span>
+                                    <span class="skill-tag">Linux</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">MLflow</span>
-                            <span class="skill-tag">CI/CD</span>
-                            <span class="skill-tag">Docker</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">DVC</span>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Cloud and MLOps</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-launch"></use></svg> MLOps Tools</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">MLflow</span>
+                                    <span class="skill-tag">CI/CD</span>
+                                    <span class="skill-tag">Docker</span>
+                                    <span class="skill-tag">Git</span>
+                                    <span class="skill-tag">DVC</span>
+                                </div>
+                            </div>
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-cloud"></use></svg> Cloud Platforms</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag highlight-aws">Amazon Web Services (AWS)</span>
+                                    <span class="skill-tag highlight-aws">AWS EC2</span>
+                                    <span class="skill-tag highlight-aws">AWS Lambda</span>
+                                    <span class="skill-tag highlight-aws">AWS EKS</span>
+                                    <span class="skill-tag highlight-aws">AWS DynamoDB</span>
+                                    <span class="skill-tag">Custom APIs</span>
+                                    <span class="skill-tag">Microsoft Azure</span>
+                                    <span class="skill-tag">IBM Watson</span>
+                                    <span class="skill-tag">IBM SPSS Modeller</span>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-
-                    <!-- 8. Medical Imaging Skills -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-pulse"></use></svg> Medical Imaging Skills</h3>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Product design and mobile engineering</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-list"></use></svg> Design and mobile tools</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Figma</span>
+                                    <span class="skill-tag">Flutter</span>
+                                    <span class="skill-tag">UI/UX Design</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">NIfTI</span>
-                            <span class="skill-tag">DICOM</span>
-                            <span class="skill-tag">ITK-Snap</span>
-                            <span class="skill-tag">Pydicom</span>
-                            <span class="skill-tag">Nibabel</span>
-                            <span class="skill-tag">MONAI</span>
-                            <span class="skill-tag">TorchIO</span>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Data and analytics</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-database"></use></svg> Databases</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">MySQL</span>
+                                    <span class="skill-tag">MongoDB</span>
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">Vector Databases</span>
+                                        <ul class="skill-subpoints">
+                                            <li>Chroma</li>
+                                            <li>FAISS</li>
+                                            <li>Pinecone</li>
+                                        </ul>
+                                    </div>
+                                    <div class="skill-item-with-subpoints">
+                                        <span class="skill-main">Graph DB</span>
+                                        <ul class="skill-subpoints">
+                                            <li>Neo4j</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-list"></use></svg> Other Skills</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Data Analysis</span>
+                                    <span class="skill-tag">Data Visualization</span>
+                                    <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
+                                    <span class="skill-tag">Data Modeling</span>
+                                    <span class="skill-tag">Pattern Recognition</span>
+                                    <span class="skill-tag">Predictive Modeling</span>
+                                    <span class="skill-tag">Web Scraping</span>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-
-                    <!-- 10. Cloud Platforms -->
-                    <div class="skill-category-card highlight-cloud glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-cloud"></use></svg> Cloud Platforms</h3>
+                    </section>
+                    <section class="capability glass glass-card" data-reveal>
+                        <h3>Sales and support automation</h3>
+                        <div class="capability-tools">
+                            <div class="skill-category-card">
+                                <div class="skill-header">
+                                    <h4><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-trend"></use></svg> Sales &amp; Marketing</h4>
+                                </div>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Zoho CRM</span>
+                                    <span class="skill-tag">Zoho Desk</span>
+                                    <span class="skill-tag">Meta Business</span>
+                                    <span class="skill-tag">MSG91</span>
+                                    <span class="skill-tag">WhatsApp Bot Development</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag highlight-aws">Amazon Web Services (AWS)</span>
-                            <span class="skill-tag highlight-aws">AWS EC2</span>
-                            <span class="skill-tag highlight-aws">AWS Lambda</span>
-                            <span class="skill-tag highlight-aws">AWS EKS</span>
-                            <span class="skill-tag highlight-aws">AWS DynamoDB</span>
-                            <span class="skill-tag">Custom APIs</span>
-                            <span class="skill-tag">Microsoft Azure</span>
-                            <span class="skill-tag">IBM Watson</span>
-                            <span class="skill-tag">IBM SPSS Modeller</span>
-                        </div>
-                    </div>
-
-                    <!-- 11. Other Skills -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-list"></use></svg> Other Skills</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Data Analysis</span>
-                            <span class="skill-tag">Data Visualization</span>
-                            <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
-                            <span class="skill-tag">Data Modeling</span>
-                            <span class="skill-tag">Pattern Recognition</span>
-                            <span class="skill-tag">Predictive Modeling</span>
-                            <span class="skill-tag">Web Scraping</span>
-                            <span class="skill-tag">Figma</span>
-                            <span class="skill-tag">Flutter</span>
-                            <span class="skill-tag">UI/UX Design</span>
-                        </div>
-                    </div>
-
-                    <!-- 12. Sales & Marketing -->
-                    <div class="skill-category-card glass glass-card" data-reveal>
-                        <div class="skill-header">
-                            <h3><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-trend"></use></svg> Sales &amp; Marketing</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Zoho CRM</span>
-                            <span class="skill-tag">Zoho Desk</span>
-                            <span class="skill-tag">Meta Business</span>
-                            <span class="skill-tag">MSG91</span>
-                            <span class="skill-tag">WhatsApp Bot Development</span>
-                        </div>
-                    </div>
+                    </section>
                 </div>
+
+                <section id="education" class="credentials-section" tabindex="-1" aria-labelledby="education-title">
+                    <div class="section-heading" data-reveal>
+                        <h3 id="education-title" class="section-title">Education</h3>
+                    </div>
+                    <div class="education-grid">
+                        <div class="education-card glass glass-card" data-reveal>
+                            <div class="education-icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-education"></use></svg></div>
+                            <h4>B.Tech in AI & Machine Learning</h4>
+                            <span class="education-institution">Hindusthan College of Engineering and Technology</span>
+                            <span class="education-date">Oct 2021 - April 2025</span>
+                            <div class="education-details">
+                                <div class="education-metric"><strong>CGPA:</strong> 8.16/10.00</div>
+                                <div class="education-metric"><strong>Specialization:</strong> Cyber Physical Systems (Hons)</div>
+                            </div>
+                        </div>
+                        <div class="education-card glass glass-card" data-reveal>
+                            <div class="education-icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-school"></use></svg></div>
+                            <h4>Higher Secondary Education</h4>
+                            <span class="education-institution">The Sengunthar Boys Hr Sec School, Erode</span>
+                            <span class="education-date">June 2019 - May 2021</span>
+                            <div class="education-details">
+                                <div class="education-metric"><strong>Percentage:</strong> 91% (Maths Computer)</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="certifications" class="credentials-section" tabindex="-1" aria-labelledby="certifications-title">
+                    <div class="section-heading" data-reveal>
+                        <h3 id="certifications-title" class="section-title">Certifications</h3>
+                    </div>
+                    <div class="certifications-grid">
+                        <div class="cert-card glass glass-card" data-reveal>
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
+                            <h4>IBM AI Engineering Professional Certificate</h4>
+                            <span>IBM</span>
+                        </div>
+                        <div class="cert-card glass glass-card" data-reveal>
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
+                            <h4>TensorFlow Advanced Techniques Specialization</h4>
+                            <span>Deep Learning.ai</span>
+                        </div>
+                        <div class="cert-card glass glass-card" data-reveal>
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
+                            <h4>Machine Learning Specialization</h4>
+                            <span>Deep Learning.ai</span>
+                        </div>
+                        <div class="cert-card glass glass-card" data-reveal>
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
+                            <h4>TensorFlow for Deep Learning Bootcamp</h4>
+                            <span>Udemy</span>
+                        </div>
+                        <div class="cert-card glass glass-card" data-reveal>
+                            <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
+                            <h4>MLOps Bootcamp</h4>
+                            <span>Udemy</span>
+                        </div>
+                    </div>
+                </section>
             </div>
         </section>
 
@@ -579,12 +665,11 @@
         <section id="projects" tabindex="-1" class="section" aria-labelledby="projects-title">
             <div class="container">
                 <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">05</span> Selected work</p>
-                    <h2 id="projects-title" class="section-title">Projects</h2>
+                    <h2 id="projects-title" class="section-title">Selected projects</h2>
                 </div>
                 <div class="projects-grid">
                     <!-- Project 1 -->
-                    <div class="project-card glass glass-card" data-reveal>
+                    <article class="project-card glass glass-card" data-reveal>
                         <div class="project-icon">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-robot"></use></svg>
                             <svg class="project-diagram" width="320" height="112" viewBox="0 0 320 112" role="img" aria-label="A YouTube video goes through CrewAI to produce a written draft">
@@ -594,17 +679,19 @@
                                 <g class="diagram-label"><text x="56" y="97">Video</text><text x="160" y="97">CrewAI</text><text x="264" y="97">Draft</text></g>
                             </svg>
                         </div>
-                        <h3>Drafts from YouTube videos</h3>
-                        <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">LLMs</span><span class="visually-hidden">, </span><span class="tech-chip">LangChain</span><span class="visually-hidden">, </span><span class="tech-chip">Streamlit</span><span class="visually-hidden">, </span><span class="tech-chip">CrewAI</span></p>
-                        <ul class="project-details">
-                            <li>I wanted a way to turn a YouTube video into a written draft.</li>
-                            <li>I built a CrewAI workflow that takes a video URL and uses GPT-4 to draft the text.</li>
-                            <li>I added DALL·E to generate images for the draft.</li>
-                        </ul>
-                    </div>
+                        <div class="project-copy">
+                            <h3>Drafts from YouTube videos</h3>
+                            <p class="project-lead">I wanted a way to turn a YouTube video into a written draft.</p>
+                            <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">LLMs</span><span class="visually-hidden">, </span><span class="tech-chip">LangChain</span><span class="visually-hidden">, </span><span class="tech-chip">Streamlit</span><span class="visually-hidden">, </span><span class="tech-chip">CrewAI</span></p>
+                            <ul class="project-details">
+                                <li><strong>Implementation.</strong> I built a CrewAI workflow that takes a video URL and uses GPT-4 to draft the text.</li>
+                                <li><strong>Outcome.</strong> I added DALL·E to generate images for the draft.</li>
+                            </ul>
+                        </div>
+                    </article>
 
                     <!-- Project 2 -->
-                    <div class="project-card glass glass-card" data-reveal>
+                    <article class="project-card glass glass-card" data-reveal>
                         <div class="project-icon">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-database"></use></svg>
                             <svg class="project-diagram" width="320" height="112" viewBox="0 0 320 112" role="img" aria-label="A question becomes a MySQL query and a plain-English answer">
@@ -614,17 +701,19 @@
                                 <g class="diagram-label"><text x="56" y="97">Question</text><text x="160" y="97">MySQL</text><text x="264" y="97">Answer</text></g>
                             </svg>
                         </div>
-                        <h3>Chat with a MySQL database</h3>
-                        <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">LLMs</span><span class="visually-hidden">, </span><span class="tech-chip">LangChain</span><span class="visually-hidden">, </span><span class="tech-chip">MySQL Database</span><span class="visually-hidden">, </span><span class="tech-chip">Streamlit</span></p>
-                        <ul class="project-details">
-                            <li>I wanted people to query a MySQL database in plain English.</li>
-                            <li>I built a Streamlit chat interface and used LangChain with Groq’s Mixtral to generate SQL.</li>
-                            <li>The app shows the SQL it used and answers the question in plain English.</li>
-                        </ul>
-                    </div>
+                        <div class="project-copy">
+                            <h3>Chat with a MySQL database</h3>
+                            <p class="project-lead">I wanted people to query a MySQL database in plain English.</p>
+                            <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">LLMs</span><span class="visually-hidden">, </span><span class="tech-chip">LangChain</span><span class="visually-hidden">, </span><span class="tech-chip">MySQL Database</span><span class="visually-hidden">, </span><span class="tech-chip">Streamlit</span></p>
+                            <ul class="project-details">
+                                <li><strong>Implementation.</strong> I built a Streamlit chat interface and used LangChain with Groq’s Mixtral to generate SQL.</li>
+                                <li><strong>Outcome.</strong> The app shows the SQL it used and answers the question in plain English.</li>
+                            </ul>
+                        </div>
+                    </article>
 
                     <!-- Project 3 -->
-                    <div class="project-card glass glass-card" data-reveal>
+                    <article class="project-card glass glass-card" data-reveal>
                         <div class="project-icon">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-shield"></use></svg>
                             <svg class="project-diagram" width="320" height="112" viewBox="0 0 320 112" role="img" aria-label="Road video passes through VGG19 for accident detection">
@@ -634,14 +723,16 @@
                                 <g class="diagram-label"><text x="56" y="97">Road video</text><text x="160" y="97">VGG19</text><text x="264" y="97">Detection</text></g>
                             </svg>
                         </div>
-                        <h3>Road accident detection</h3>
-                        <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">Deep Learning (CNN)</span><span class="visually-hidden">, </span><span class="tech-chip">Transfer Learning</span></p>
-                        <ul class="project-details">
-                            <li>I built a prototype to spot road accidents in real time.</li>
-                            <li>I trained a VGG19 model with Adam and got 94% validation accuracy and 89% test accuracy.</li>
-                            <li>I submitted the prototype proposal to Coimbatore’s Commissioner of Police.</li>
-                        </ul>
-                    </div>
+                        <div class="project-copy">
+                            <h3>Road accident detection</h3>
+                            <p class="project-lead">I built a prototype to spot road accidents in real time.</p>
+                            <p class="project-tech"><span class="tech-chip">Python</span><span class="visually-hidden">, </span><span class="tech-chip">Deep Learning (CNN)</span><span class="visually-hidden">, </span><span class="tech-chip">Transfer Learning</span></p>
+                            <ul class="project-details">
+                                <li><strong>Implementation.</strong> I trained a VGG19 model with Adam and got <strong>94% validation accuracy</strong> and <strong>89% test accuracy</strong>.</li>
+                                <li><strong>Outcome.</strong> I submitted the prototype proposal to Coimbatore’s Commissioner of Police.</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
                 <div class="projects-footer">
                     <a href="https://www.linkedin.com/in/sivadhandapani-s-25/" target="_blank" rel="noopener noreferrer" class="btn btn-outline glass">
@@ -652,86 +743,16 @@
             </div>
         </section>
 
-        <!-- Education Section -->
-        <section id="education" tabindex="-1" class="section" aria-labelledby="education-title">
-            <div class="container">
-                <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">06</span> Academic background</p>
-                    <h2 id="education-title" class="section-title">Education</h2>
-                </div>
-                <div class="education-grid">
-                    <div class="education-card glass glass-card" data-reveal>
-                        <div class="education-icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-education"></use></svg></div>
-                        <h3>B.Tech in AI & Machine Learning</h3>
-                        <span class="education-institution">Hindusthan College of Engineering and Technology</span>
-                        <span class="education-date">Oct 2021 - April 2025</span>
-                        <div class="education-details">
-                            <div class="education-metric"><strong>CGPA:</strong> 8.16/10.00</div>
-                            <div class="education-metric"><strong>Specialization:</strong> Cyber Physical Systems (Hons)</div>
-                        </div>
-                    </div>
-                    <div class="education-card glass glass-card" data-reveal>
-                        <div class="education-icon"><svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-school"></use></svg></div>
-                        <h3>Higher Secondary Education</h3>
-                        <span class="education-institution">The Sengunthar Boys Hr Sec School, Erode</span>
-                        <span class="education-date">June 2019 - May 2021</span>
-                        <div class="education-details">
-                            <div class="education-metric"><strong>Percentage:</strong> 91% (Maths Computer)</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications Section -->
-        <section id="certifications" tabindex="-1" class="section" aria-labelledby="certifications-title">
-            <div class="container">
-                <div class="section-heading" data-reveal>
-                    <p class="section-eyebrow"><span class="section-index" aria-hidden="true">07</span> Credentials</p>
-                    <h2 id="certifications-title" class="section-title">Certifications</h2>
-                </div>
-                <div class="certifications-grid">
-                    <div class="cert-card glass glass-card" data-reveal>
-                        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
-                        <h3>IBM AI Engineering Professional Certificate</h3>
-                        <span>IBM</span>
-                    </div>
-                    <div class="cert-card glass glass-card" data-reveal>
-                        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
-                        <h3>TensorFlow Advanced Techniques Specialization</h3>
-                        <span>Deep Learning.ai</span>
-                    </div>
-                    <div class="cert-card glass glass-card" data-reveal>
-                        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
-                        <h3>Machine Learning Specialization</h3>
-                        <span>Deep Learning.ai</span>
-                    </div>
-                    <div class="cert-card glass glass-card" data-reveal>
-                        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
-                        <h3>TensorFlow for Deep Learning Bootcamp</h3>
-                        <span>Udemy</span>
-                    </div>
-                    <div class="cert-card glass glass-card" data-reveal>
-                        <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-certificate"></use></svg>
-                        <h3>MLOps Bootcamp</h3>
-                        <span>Udemy</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Contact / Hire Me Section -->
         <section id="contact" tabindex="-1" class="section" aria-labelledby="contact-title">
-            <div class="container">
-                <div class="contact-panel glass" data-reveal>
-                    <div class="contact-heading-row">
-                        <div class="section-heading" data-reveal>
-                            <p class="section-eyebrow"><span class="section-index" aria-hidden="true">08</span> Contact</p>
+            <div class="container contact-layout">
+                <div class="contact-panel" data-reveal>
+                    <div class="contact-intro">
+                        <div class="section-heading">
                             <h2 id="contact-title" class="section-title">Get in touch</h2>
                         </div>
-                        <img class="contact-portrait" src="assets/contact_pic.jpg" width="384" height="512" loading="lazy" decoding="async" alt="Sivadhandapani S at his desk with a monitor behind him">
+                        <p class="contact-subtitle">Email me or message me on LinkedIn if you’re hiring for work on mobile vision or applied AI.</p>
                     </div>
-                    <p class="contact-subtitle">Email me or message me on LinkedIn if you’re hiring for work on mobile vision or applied AI.</p>
                     <div class="contact-actions">
                         <a href="mailto:sivadhandapanis25@gmail.com?subject=Contact" class="btn btn-primary">
                             <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-mail"></use></svg> Contact
@@ -762,6 +783,9 @@
                         </div>
                     </div>
                 </div>
+                <figure class="contact-photo" data-reveal>
+                    <img src="assets/contact_pic.jpg" width="384" height="512" loading="lazy" decoding="async" alt="Sivadhandapani S at his desk with a monitor behind him">
+                </figure>
             </div>
         </section>
     </main>
@@ -769,7 +793,6 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Sivadhandapani S</p>
-            <!-- On compact screens this control sits beside the footer copy. -->
             <button id="goToTop" class="go-to-top glass" type="button" hidden aria-label="Go to top">
                 <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#icon-up"></use></svg>
             </button>

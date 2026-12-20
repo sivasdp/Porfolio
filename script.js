@@ -44,6 +44,7 @@ function syncMenu() {
 
 syncMenu();
 document.documentElement.classList.add('nav-ready');
+requestAnimationFrame(() => document.documentElement.classList.add('page-ready'));
 compactNav.addEventListener('change', syncMenu);
 
 menuToggle.addEventListener('click', () => {
@@ -114,7 +115,7 @@ updateScrollState();
 
 goToTop.addEventListener('click', () => {
     nav.querySelector('.logo').focus({ preventScroll: true });
-    window.scrollTo({ top: 0 });
+    window.scrollTo({ top: 0, behavior: 'instant' });
 });
 
 if ('IntersectionObserver' in window) {
